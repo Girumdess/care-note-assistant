@@ -31,7 +31,7 @@ jobs:
         run: python .github/scripts/wake_demo.py
       - name: Save screenshot if it failed
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: wake-failure
           path: wake-failure.png

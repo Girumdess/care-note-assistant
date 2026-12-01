@@ -29,7 +29,7 @@ jobs:
           for i in $(seq 1 30); do curl -sf http://localhost:8501/_stcore/health && break; sleep 2; done
       - name: Take screenshots
         run: python .github/scripts/screenshot_tabs.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: ui-screenshots
